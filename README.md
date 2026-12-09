@@ -1,8 +1,24 @@
-# React + Vite
+# Nöbetçi Eczane
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Türkiye haritası ve il listesi üzerinden il seçerek nöbetçi eczane sorgulamak için hazırladığım arayüz. Context API ile, herhangi bir nöbetçi eczane API'si entegre edilebilecek şekilde basit tutuldu.
 
-Currently, two official plugins are available:
+## Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Etkileşimli Türkiye haritası üzerinden il seçimi
+- Liste görünümü ve il adına göre arama (Türkçe karakter duyarlı)
+- Harita ↔ liste görünümü arasında geçiş
+- Seçilen il için Ant Design modal penceresi
+- Context API ile seçilen ilin uygulama genelinde paylaşılması
+
+## Teknolojiler
+
+React, Vite, Tailwind CSS, Ant Design, React Router, Axios, turkey-map-react
+
+## Çalıştırma
+
+```bash
+npm install
+npm run dev
+```
+
+> Not: Eczane verisi için herhangi bir API henüz bağlanmamıştır; il verisi `src/data.js` içindedir.
